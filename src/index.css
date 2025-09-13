@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(220, 15%, 25%);
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    background-color: hsl(220, 15%, 8%);
+    color: hsl(220, 15%, 95%);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-card border rounded-lg shadow-card;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-md hover:bg-primary/90 transition-colors;
+  }
+  
+  .btn-accent {
+    @apply bg-accent text-black px-4 py-2 rounded-md hover:bg-accent/90 transition-colors font-medium;
+  }
+}
